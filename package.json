@@ -13,7 +13,7 @@
     "dotenv": "^18.0.10",
     "puppeteer": "^26.3.0",
     "ts-node": "^10.9.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "private": true,
   "license": "MIT"
